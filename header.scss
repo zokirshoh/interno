@@ -1,0 +1,79 @@
+header {
+  width: 1517px;
+  height: 831px;
+  background-image: url("/images/IMAGE\ \(48\).png");
+  .text {
+    padding: 195px 120px;
+    h1 {
+      @include font(400, 80px, 0%, #292f36);
+      font-family: "DM Serif Display";
+    }
+    p {
+      @include font(400, 22px, 0%, #4d5053);
+      margin-top: 19px;
+    }
+    button {
+      padding: 22px 34px;
+      margin-top: 35px;
+      border: none;
+      border: 2px solid #292f36;
+      background-color: #292f36;
+      @include font(400, 18px, 0%, #ffffff);
+      width: 207px;
+      height: 71px;
+      border-radius: 18px;
+      border-width: 2px;
+    }
+  }
+  .center-text {
+    height: 450px;
+    padding: 100px 120px; 
+    @include flex(center, center, 140px);
+    .tops {
+      text-align: center;
+      margin-top: 100px;
+      h3 {
+        margin-left: 70px;
+        @include font(400, 25px, 0%, #292f36);
+        font-family: "DM Serif Display";
+        width: 174px;
+        height: 39px;
+      }
+      p {
+        @include font(400, 22px, 0%, #4D5053);
+        margin-top: 17px;
+      }
+      button{
+        margin-top: 48px;
+        padding: 20px 98px;
+        border: none;
+        background-color: #ffffff;
+        display: flex;
+        @include font(400, 18px, 0%, #4D5053);
+      }
+    }
+    .topss {
+      text-align: center;
+      margin-top: 100px;
+      h3 {
+        margin-left: 70px;
+        @include font(400, 25px, 0%, #292f36);
+        font-family: "DM Serif Display";
+        width: 174px;
+        height: 39px;
+      }
+      p {
+        @include font(400, 22px, 0%, #4D5053);
+        margin-top: 17px;
+      }
+      button{
+        margin-top: 15px;
+        padding: 20px 98px;
+        border: none;
+        background-color: #ffffff;
+        display: flex;
+        @include font(400, 18px, 0%, #4D5053);
+      }
+    }
+  }
+}

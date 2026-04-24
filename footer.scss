@@ -1,0 +1,40 @@
+footer {
+  margin-top: -80px;
+  padding: 130px 120px;
+  @include flex(center, start, 83.36px);
+  .left-logo {
+    p {
+      @include font(400, 22px, 0%, #4d5053);
+      margin-top: 15px;
+    }
+    .imgs {
+      margin-top: 29px;
+      @include flex(center, start, 40px);
+    }
+  }
+  .foot-center {
+    margin-top: 160px;
+    @include flex(center, center, 132px);
+    .text8 {
+      h4 {
+        @include font(400, 25px, 0%, #292f36);
+        font-family: "DM Serif Display";
+      }
+      p {
+        @include font(400, 22px, 0%, #4d5053);
+        margin-top: 30px;
+      }
+    }
+    .text18 {
+      margin-top: -90px;
+      h4 {
+        @include font(400, 25px, 0%, #292f36);
+        font-family: "DM Serif Display";
+      }
+      p {
+        @include font(400, 22px, 0%, #4d5053);
+        margin-top: 30px;
+      }
+    }
+  }
+}

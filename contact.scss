@@ -1,0 +1,37 @@
+.contact {
+  margin-top: 357px;
+  margin-left: 120px;
+  height: 850px;
+  .blog {
+    text-align: center;
+    h2 {
+      @include font(400, 47px, 0%, #292f36);
+      font-family: "DM Serif Display";
+    }
+    p {
+      @include font(400, 22px, 0%, #4d5053);
+      margin-top: 20px;
+    }
+  }
+  .container1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    .four {
+      margin-top: 70.39px;
+      .set {
+        width: 590px;
+        height: 95px;
+        @include flex(center, space-between, 30px);
+        .all {
+          h5 {
+            @include font(400, 24px, 0%, #292f36);
+          }
+          p {
+            @include font(400, 22px, 0%, #4d5053);
+          }
+        }
+      }
+    }
+  }
+
+}

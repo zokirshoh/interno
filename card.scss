@@ -1,0 +1,51 @@
+.card {
+  margin-top: 980px;
+  padding: 145px 120px;
+  .blogs {
+    text-align: center;
+    h2 {
+      @include font(400, 47px, 0%, #292f36);
+      font-family: "DM Serif Display";
+    }
+    p {
+      @include font(400, 22px, 0%, #4d5053);
+      margin-top: 20px;
+    }
+  }
+  .si-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    .cards {
+      margin-top: 69.98px;
+      padding: 21px;
+      border: 1px solid #e7e7e7;
+      width: 387px;
+      height: 515px;
+      border-radius: 62px;
+      border-width: 1px;
+      button {
+        position: relative;
+        left: -325px;
+        top: -48px;
+        padding: 9px 10px;
+        border: none;
+        width: 125px;
+        height: 44px;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+        @include font(400, 14px, 0%, #4d5053);
+        background-color: #ffffff;
+      }
+      h3 {
+        @include font(400, 25px, 0%, #292f36);
+        margin-top: -28px;
+        font-family: "DM Serif Display";
+      }
+      .title {
+        @include flex(center, space-between, 8px);
+        margin-top: 20px;
+      }
+    }
+  }
+}

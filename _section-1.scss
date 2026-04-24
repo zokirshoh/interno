@@ -1,0 +1,44 @@
+.one {
+  margin-top: 243px;
+  width: 1200px;
+  height: 675px;
+  border-radius: 70px;
+  background-color: #f4f0ec;
+  padding: 103px 50px;
+  margin-left: 150px;
+  h2 {
+    @include font(400, 45px, 0%, #292f36);
+    text-align: center;
+    font-family: "DM Serif Display";
+  }
+  .container {
+    @include flex(center, center, 17px);
+    .three {
+      margin-top: 47px;
+      width: 354px;
+      height: 287px;
+      border-radius: 30px;
+      background-color: #ffffff;
+      padding: 49.61px 35px;
+      .tips {
+        position: relative;
+        left: 95px;
+        top: -75px;
+        h6 {
+          @include font(400, 25px, 0%, #292f36);
+        }
+        span {
+          @include font(400, 18px, 0%, #4d5053);
+        }
+      }
+      p {
+        @include font(400, 20px, 0%, #4d5053);
+        margin-top: -40px;
+      }
+    }
+  }
+  .tops-imgs{
+    margin-top: 260px;
+    @include flex(center, center, 125px);
+  }
+}

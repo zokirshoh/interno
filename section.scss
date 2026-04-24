@@ -1,0 +1,39 @@
+section {
+  @include flex(center, start, 116px);
+  margin-top: 595px;
+  margin-left: 120px;
+  .text2 {
+    margin-top: -140px;
+    h2 {
+      @include font(400, 50px, 0%, #292f36);
+      font-family: "DM Serif Display";
+    }
+    p {
+      @include font(400, 22px, 0%, #4d5053);
+      margin-top: 42px;
+    }
+    .call {
+      display: flex;
+      margin-top: 29.8px;
+      span {
+        @include font(400, 24px, 0%, #4d5053);
+        margin-left: 20px;
+      }
+      p {
+        @include font(400, 22px, 0%, #4d5053);
+        margin-left: -120px;
+      }
+    }
+    button {
+      @include font(400, 18px, 0%, #ffffff);
+      padding: 21px 34px;
+      border: none;
+      background-color: #292f36;
+      width: 263px;
+      height: 71px;
+      border-radius: 18px;
+      border-width: 2px;
+      margin-top: 50px;
+    }
+  }
+}

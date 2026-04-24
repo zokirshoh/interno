@@ -1,0 +1,519 @@
+nav {
+  padding: 26px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 40px;
+}
+nav .links a {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292F36;
+}
+nav .links :hover {
+  color: #CDA274;
+}
+
+header {
+  width: 1517px;
+  height: 831px;
+  background-image: url("/images/IMAGE (48).png");
+}
+header .text {
+  padding: 195px 120px;
+}
+header .text h1 {
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+}
+header .text p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 19px;
+}
+header .text button {
+  padding: 22px 34px;
+  margin-top: 35px;
+  border: none;
+  border: 2px solid #292f36;
+  background-color: #292f36;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  width: 207px;
+  height: 71px;
+  border-radius: 18px;
+  border-width: 2px;
+}
+header .center-text {
+  height: 450px;
+  padding: 100px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 140px;
+}
+header .center-text .tops {
+  text-align: center;
+  margin-top: 100px;
+}
+header .center-text .tops h3 {
+  margin-left: 70px;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+  width: 174px;
+  height: 39px;
+}
+header .center-text .tops p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4D5053;
+  margin-top: 17px;
+}
+header .center-text .tops button {
+  margin-top: 48px;
+  padding: 20px 98px;
+  border: none;
+  background-color: #ffffff;
+  display: flex;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4D5053;
+}
+header .center-text .topss {
+  text-align: center;
+  margin-top: 100px;
+}
+header .center-text .topss h3 {
+  margin-left: 70px;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+  width: 174px;
+  height: 39px;
+}
+header .center-text .topss p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4D5053;
+  margin-top: 17px;
+}
+header .center-text .topss button {
+  margin-top: 15px;
+  padding: 20px 98px;
+  border: none;
+  background-color: #ffffff;
+  display: flex;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4D5053;
+}
+
+section {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 116px;
+  margin-top: 595px;
+  margin-left: 120px;
+}
+section .text2 {
+  margin-top: -140px;
+}
+section .text2 h2 {
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+}
+section .text2 p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 42px;
+}
+section .text2 .call {
+  display: flex;
+  margin-top: 29.8px;
+}
+section .text2 .call span {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-left: 20px;
+}
+section .text2 .call p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-left: -120px;
+}
+section .text2 button {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  padding: 21px 34px;
+  border: none;
+  background-color: #292f36;
+  width: 263px;
+  height: 71px;
+  border-radius: 18px;
+  border-width: 2px;
+  margin-top: 50px;
+}
+
+.one {
+  margin-top: 243px;
+  width: 1200px;
+  height: 675px;
+  border-radius: 70px;
+  background-color: #f4f0ec;
+  padding: 103px 50px;
+  margin-left: 150px;
+}
+.one h2 {
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  text-align: center;
+  font-family: "DM Serif Display";
+}
+.one .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+}
+.one .container .three {
+  margin-top: 47px;
+  width: 354px;
+  height: 287px;
+  border-radius: 30px;
+  background-color: #ffffff;
+  padding: 49.61px 35px;
+}
+.one .container .three .tips {
+  position: relative;
+  left: 95px;
+  top: -75px;
+}
+.one .container .three .tips h6 {
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+}
+.one .container .three .tips span {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+}
+.one .container .three p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: -40px;
+}
+.one .tops-imgs {
+  margin-top: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 125px;
+}
+
+.contact {
+  margin-top: 357px;
+  margin-left: 120px;
+  height: 850px;
+}
+.contact .blog {
+  text-align: center;
+}
+.contact .blog h2 {
+  font-weight: 400;
+  font-size: 47px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+}
+.contact .blog p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 20px;
+}
+.contact .container1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.contact .container1 .four {
+  margin-top: 70.39px;
+}
+.contact .container1 .four .set {
+  width: 590px;
+  height: 95px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.contact .container1 .four .set .all h5 {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+}
+.contact .container1 .four .set .all p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+}
+
+.card {
+  margin-top: 980px;
+  padding: 145px 120px;
+}
+.card .blogs {
+  text-align: center;
+}
+.card .blogs h2 {
+  font-weight: 400;
+  font-size: 47px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+}
+.card .blogs p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 20px;
+}
+.card .si-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.card .si-card .cards {
+  margin-top: 69.98px;
+  padding: 21px;
+  border: 1px solid #e7e7e7;
+  width: 387px;
+  height: 515px;
+  border-radius: 62px;
+  border-width: 1px;
+}
+.card .si-card .cards button {
+  position: relative;
+  left: -325px;
+  top: -48px;
+  padding: 9px 10px;
+  border: none;
+  width: 125px;
+  height: 44px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  background-color: #ffffff;
+}
+.card .si-card .cards h3 {
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  margin-top: -28px;
+  font-family: "DM Serif Display";
+}
+.card .si-card .cards .title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.black {
+  width: 1200px;
+  height: 414px;
+  border-radius: 70px;
+  background-color: #292f36;
+  margin-left: 150px;
+}
+.black .text8 {
+  text-align: center;
+}
+.black .text8 h2 {
+  padding-top: 100px;
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  font-family: "DM Serif Display";
+}
+.black .text8 p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 9px;
+}
+.black .text8 button {
+  padding: 21px 34px;
+  border: none;
+  width: 241px;
+  height: 71px;
+  background-color: #CDA274;
+  margin-top: 31px;
+  border-radius: 18px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+
+footer {
+  margin-top: -80px;
+  padding: 130px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 83.36px;
+}
+footer .left-logo p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 15px;
+}
+footer .left-logo .imgs {
+  margin-top: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 40px;
+}
+footer .foot-center {
+  margin-top: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 132px;
+}
+footer .foot-center .text8 h4 {
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+}
+footer .foot-center .text8 p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 30px;
+}
+footer .foot-center .text18 {
+  margin-top: -90px;
+}
+footer .foot-center .text18 h4 {
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #292f36;
+  font-family: "DM Serif Display";
+}
+footer .foot-center .text18 p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #4d5053;
+  margin-top: 30px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: "Jost", sans-serif;
+}
+
+/*# sourceMappingURL=index.css.map */

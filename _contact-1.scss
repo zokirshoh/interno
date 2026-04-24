@@ -1,0 +1,29 @@
+.black {
+  width: 1200px;
+  height: 414px;
+  border-radius: 70px;
+  background-color: #292f36;
+  margin-left: 150px;
+  .text8 {
+    text-align: center;
+    h2 {
+      padding-top: 100px;
+      @include font(400, 50px, 0%, #ffffff);
+      font-family: "DM Serif Display";
+    }
+    p {
+      @include font(400, 22px, 0%, #ffffff);
+      margin-top: 9px;
+    }
+    button {
+      padding: 21px 34px;
+      border: none;
+      width: 241px;
+      height: 71px;
+      background-color: #CDA274;
+      margin-top: 31px;
+      border-radius: 18px;
+      @include font(400, 18px, 0%, #FFFFFF);
+    }
+  }
+}
